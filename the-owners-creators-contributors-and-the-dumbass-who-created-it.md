@@ -1,0 +1,2 @@
+hi, my name is Logan, and me and a lot of chat gipiti helped create this mess of a website. This is for all my friends at school, but my other friend who shall not be named is helping me in pull requests, also Nathan is a bum
+;)
